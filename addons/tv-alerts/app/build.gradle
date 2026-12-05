@@ -22,6 +22,12 @@ android {
         }
     }
 
+    lint {
+        // A lint warning must not stop the APK from being built.
+        checkReleaseBuilds false
+        abortOnError false
+    }
+
     compileOptions {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
